@@ -1,0 +1,60 @@
+{
+  "schema": "page-audit-report/1",
+  "source_sha256": "1759ca801b0bbf8862b162d46463b23df1f8b3b44f54464b8c893a4429a5a93d",
+  "export_sha256": "0ed97581a8c905374f898c8d684c90e84ccd83e6bf6ae62ba025c7edda4b83ce",
+  "page_count": 5,
+  "notes": [],
+  "verdict": "NO_COVERAGE_RED_FLAGS",
+  "pages": [
+    {
+      "page": 1,
+      "page_record_present": true,
+      "source_native_characters": 59,
+      "export_body_characters": 59,
+      "native_token_overlap": 1.0,
+      "dark_pixels_256px": null,
+      "flags": [],
+      "note": null
+    },
+    {
+      "page": 2,
+      "page_record_present": true,
+      "source_native_characters": 68,
+      "export_body_characters": 68,
+      "native_token_overlap": 1.0,
+      "dark_pixels_256px": null,
+      "flags": [],
+      "note": null
+    },
+    {
+      "page": 3,
+      "page_record_present": true,
+      "source_native_characters": 0,
+      "export_body_characters": 19,
+      "native_token_overlap": null,
+      "dark_pixels_256px": null,
+      "flags": [],
+      "note": "No native text; OCR correctness not assessed."
+    },
+    {
+      "page": 4,
+      "page_record_present": true,
+      "source_native_characters": 0,
+      "export_body_characters": 0,
+      "native_token_overlap": null,
+      "dark_pixels_256px": 0,
+      "flags": [],
+      "note": "Blank-looking page explicitly accepted."
+    },
+    {
+      "page": 5,
+      "page_record_present": true,
+      "source_native_characters": 30,
+      "export_body_characters": 30,
+      "native_token_overlap": 1.0,
+      "dark_pixels_256px": null,
+      "flags": [],
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.0.0",
+  "name": "synthetic",
+  "pages": {
+    "1": {
+      "page_no": 1,
+      "size": {
+        "width": 612,
+        "height": 792
+      }
+    },
+    "2": {
+      "page_no": 2,
+      "size": {
+        "width": 612,
+        "height": 792
+      }
+    },
+    "3": {
+      "page_no": 3,
+      "size": {
+        "width": 612,
+        "height": 792
+      }
+    },
+    "4": {
+      "page_no": 4,
+      "size": {
+        "width": 612,
+        "height": 792
+      }
+    },
+    "5": {
+      "page_no": 5,
+      "size": {
+        "width": 612,
+        "height": 792
+      }
+    }
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/tables/0"
+      }
+    ]
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": []
+  },
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "text": "A synthetic specimen record contains six independent observations.",
+      "orig": "A synthetic specimen record contains six independent observations.",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 0,
+            "t": 792,
+            "r": 612,
+            "b": 0,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ]
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "text": "The report",
+      "orig": "The report contains seven measurements with distinct numerical values 12 18 24.",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 0,
+            "t": 792,
+            "r": 612,
+            "b": 0,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "text": "SYNTHETIC RASTER PAGE",
+      "orig": "SYNTHETIC RASTER PAGE",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 0,
+            "t": 792,
+            "r": 612,
+            "b": 0,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "label": "table",
+      "content_layer": "body",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 0,
+            "t": 792,
+            "r": 612,
+            "b": 0,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "data": {
+        "num_rows": 3,
+        "num_cols": 2,
+        "table_cells": [
+          {
+            "text": "Group",
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "column_header": true,
+            "row_header": false
+          },
+          {
+            "text": "Value",
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "column_header": true,
+            "row_header": false
+          },
+          {
+            "text": "Control",
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "column_header": false,
+            "row_header": false
+          },
+          {
+            "text": "12",
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "column_header": false,
+            "row_header": false
+          },
+          {
+            "text": "Treatment",
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "column_header": false,
+            "row_header": false
+          },
+          {
+            "text": "18",
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "column_header": false,
+            "row_header": false
+          }
+        ]
+      }
+    }
+  ],
+  "pictures": [],
+  "groups": []
+}
